@@ -1,0 +1,18 @@
+<!--
+  Add these lines inside the <manifest> tag of:
+  android/app/src/main/AndroidManifest.xml
+  (keep everything else react-native init already generated)
+-->
+
+<!-- Internet - required for Firebase -->
+<uses-permission android:name="android.permission.INTERNET" />
+
+<!-- Camera - for taking profile photos -->
+<uses-permission android:name="android.permission.CAMERA" />
+
+<!-- Storage - Android 12 and below -->
+<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+    android:maxSdkVersion="32" />
+
+<!-- Android 13+ uses granular media permissions -->
+<uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
